@@ -1,0 +1,1 @@
+1. Plan is to use the quantlib libraries to sample pricing for various financial products.
